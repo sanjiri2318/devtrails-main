@@ -1,4 +1,4 @@
-const BASE = '/api';
+const BASE = 'https://parametrix.onrender.com/api';
 
 async function req(url, opts = {}) {
   const res  = await fetch(url, { headers: { 'Content-Type': 'application/json' }, ...opts });
