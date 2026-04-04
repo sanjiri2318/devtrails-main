@@ -5,7 +5,7 @@ const path = require('path');
 
 const app = express();
 const PORT = process.env.PORT || 5000;
-const MONGO_URI = process.env.MONGO_URI || 'mongodb://localhost:27017/gig_insurance';
+const MONGO_URI =  process.env.MONGO_URI || 'mongodb+srv://youruser:yourpass@cluster0.xxxxx.mongodb.net/gig_insurance?retryWrites=true&w=majority';
 
 // Middleware
 app.use(cors());
